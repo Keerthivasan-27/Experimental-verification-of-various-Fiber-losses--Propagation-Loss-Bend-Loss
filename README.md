@@ -96,10 +96,11 @@ This \(a\) is for **950nm wavelength**.
 ## TABULATION
 
 ### Propagation Loss
-<img width="1004" height="1600" alt="image" src="https://github.com/user-attachments/assets/399ad7b9-3e4f-4eae-bcfe-46bd040b1789" />
+<img width="883" height="1280" alt="image" src="https://github.com/user-attachments/assets/1dee7b97-7723-4294-bded-d2fca1232670" />
+
 
 ### Bending Loss
-<img width="692" height="1098" alt="image" src="https://github.com/user-attachments/assets/d993fcfb-691c-424b-8af0-8c72de833af2" />
+<img width="1080" height="1123" alt="image" src="https://github.com/user-attachments/assets/1e1474f5-a8d1-4a07-a72e-894d0cd156f0" />
 
 
 ---
